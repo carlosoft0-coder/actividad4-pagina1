@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ejemplos de Menús CSS</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    background:#f4f4f4;
+}
+
+section{
+    padding:30px;
+    margin:20px;
+    background:white;
+    border-radius:8px;
+}
+
+.menu-horizontal ul{
+    list-style:none;
+    display:flex;
+    background:#333;
+    padding:0;
+    margin:0;
+}
+
+.menu-horizontal li a{
+    display:block;
+    padding:15px 20px;
+    color:white;
+    text-decoration:none;
+}
+
+.menu-horizontal li a:hover{
+    background:#555;
+}
+
+.menu-vertical ul{
+    list-style:none;
+    padding:0;
+    width:200px;
+}
+
+.menu-vertical li a{
+    display:block;
+    padding:10px;
+    background:#ddd;
+    text-decoration:none;
+    color:black;
+    margin-bottom:5px;
+}
+
+.menu-vertical li a:hover{
+    background:#bbb;
+}
+
+.menu-dropdown ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+    display:flex;
+    background:#222;
+}
+
+.menu-dropdown li{
+    position:relative;
+}
+
+.menu-dropdown a{
+    display:block;
+    padding:15px;
+    color:white;
+    text-decoration:none;
+}
+
+.menu-dropdown li:hover{
+    background:#444;
+}
+
+.submenu{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    background:#333;
+    min-width:150px;
+}
+
+.submenu li a{
+    padding:10px;
+}
+
+.menu-dropdown li:hover .submenu{
+    display:block;
+}
+
+.menu-hamburguesa{
+    background:#111;
+    padding:10px;
+}
+
+#toggle{
+    display:none;
+}
+
+.icono{
+    font-size:25px;
+    color:white;
+    cursor:pointer;
+}
+
+.menu-movil{
+    display:none;
+    list-style:none;
+    padding:0;
+}
+
+.menu-movil li a{
+    display:block;
+    padding:10px;
+    color:white;
+    text-decoration:none;
+    background:#333;
+}
+
+.menu-movil li a:hover{
+    background:#555;
+}
+
+#toggle:checked + .icono + .menu-movil{
+    display:block;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1 style="text-align:center; margin-top:20px;">Ejemplos de Menús en CSS</h1>
+
+<section>
+<h2>1. Menú Horizontal</h2>
+<nav class="menu-horizontal">
+    <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Servicios</a></li>
+        <li><a href="#">Productos</a></li>
+        <li><a href="#">Contacto</a></li>
+    </ul>
+</nav>
+</section>
+
+<section>
+<h2>2. Menú Vertical</h2>
+<nav class="menu-vertical">
+    <ul>
+        <li><a href="#">Dashboard</a></li>
+        <li><a href="#">Usuarios</a></li>
+        <li><a href="#">Configuración</a></li>
+        <li><a href="#">Cerrar Sesión</a></li>
+    </ul>
+</nav>
+</section>
+
+<section>
+<h2>3. Menú Desplegable (Dropdown)</h2>
+<nav class="menu-dropdown">
+    <ul>
+        <li><a href="#">Inicio</a></li>
+        <li>
+            <a href="#">Productos</a>
+            <ul class="submenu">
+                <li><a href="#">Laptop</a></li>
+                <li><a href="#">Celulares</a></li>
+                <li><a href="#">Accesorios</a></li>
+            </ul>
+        </li>
+        <li><a href="#">Contacto</a></li>
+    </ul>
+</nav>
+</section>
+
+<section>
+<h2>4. Menú Hamburguesa (Responsive sin JS)</h2>
+<nav class="menu-hamburguesa">
+    
+    <input type="checkbox" id="toggle">
+    <label for="toggle" class="icono">☰ Menú</label>
+
+    <ul class="menu-movil">
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Servicios</a></li>
+        <li><a href="#">Productos</a></li>
+        <li><a href="#">Contacto</a></li>
+    </ul>
+
+</nav>
+</section>
+
+</body>
+</html>
